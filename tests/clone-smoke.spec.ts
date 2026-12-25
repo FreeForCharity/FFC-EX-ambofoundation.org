@@ -69,6 +69,13 @@ test('a policy page keeps its own title once its scripts have run', async ({ pag
   }
 })
 
+test('a missing address answers 404 with the site menu', async ({ page }) => {
+  const res = await page.goto('/no/such-page/')
+  expect(res?.status()).toBe(404)
+  await expect(page).toHaveTitle(/^Page Not Found/)
+  await expect(page.locator('.et-l--header a[href$="/contact/"]').first()).toBeAttached()
+})
+
 test('the phone menu opens with links at 390px', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
