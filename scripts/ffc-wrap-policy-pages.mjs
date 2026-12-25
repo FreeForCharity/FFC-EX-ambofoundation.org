@@ -198,6 +198,50 @@ function titleOf(html) {
   return m ? m[1].trim() : null;
 }
 
+/** `value` as Next.js writes it inside a self.__next_f.push string. */
+function inFlight(value) {
+  const plain = String(value)
+    .replace(/&quot;/g, '"')
+    .replace(/&#(?:39|x27);/gi, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+  return JSON.stringify(JSON.stringify(plain))
+    .slice(1, -1)
+    .replace(/[&<>]/g, (c) => `\\u00${c.charCodeAt(0).toString(16)}`);
+}
+
+function attrOf(html, tagPattern, attr) {
+  const tag = tagPattern.exec(String(html));
+  const m = tag && new RegExp(`\\b${attr}=(["'])([\\s\\S]*?)\\1`, 'i').exec(tag[0]);
+  return m ? m[2] : null;
+}
+
+/**
+ * A shell that is itself a Next.js page puts its own title, description and
+ * canonical back when it hydrates, so every policy page read "Home" in the
+ * browser tab and told search engines it was the home page. Give the shell's
+ * script data the policy page's values. A WordPress shell has no such data.
+ */
+function swapFlightMetadata(out, shell, policy) {
+  const values = [
+    (h) => titleOf(h),
+    (h) => attrOf(h, /<meta\b[^>]*name=["']description["'][^>]*>/i, 'content'),
+    (h) => attrOf(h, /<link\b[^>]*rel=["']canonical["'][^>]*>/i, 'href'),
+  ].map((read) => [read(shell), read(policy)]);
+  return out.replace(
+    /<script\b[^>]*>\s*self\.__next_f\.push\([\s\S]*?<\/script\b[^>]*>/gi,
+    (script) =>
+      script.replace(
+        /(\\"(?:children|content|href)\\":)(\\"(?:\\\\\\"|[^"\\]|\\(?!"))*\\")/g,
+        (whole, key, value) => {
+          const hit = values.find(([from, to]) => from && to && value === inFlight(from));
+          return hit ? key + inFlight(hit[1]) : whole;
+        },
+      ),
+  );
+}
+
 /**
  * Put `policyHtml`'s content into `shellHtml` (the clone's home page).
  * Returns null when either page lacks a usable region, so the caller keeps
@@ -233,6 +277,7 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
     out,
     /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script\b[^>]*>/gi,
   );
+  out = swapFlightMetadata(out, shell, policyHtml);
   if (route) {
     out = out.replace(
       /<\/title>/i,

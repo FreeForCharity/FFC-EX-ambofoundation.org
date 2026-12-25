@@ -61,6 +61,14 @@ for (const path of PAGES) {
   })
 }
 
+test('a policy page keeps its own title once its scripts have run', async ({ page }) => {
+  await page.goto('/privacy-policy/', { waitUntil: 'networkidle' })
+  await expect(page).toHaveTitle(/^Privacy Policy/)
+  for (const link of await page.locator('link[rel="canonical"]').all()) {
+    expect(await link.getAttribute('href')).toContain('privacy-policy')
+  }
+})
+
 test('the phone menu opens with links at 390px', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
