@@ -1,0 +1,394 @@
+{
+  "domain": "ambofoundation.org",
+  "mount": "",
+  "capturedAt": "2026-12-25T02:43:32.728Z",
+  "restRoot": "https://ambofoundation.org/wp-json/",
+  "restFlavor": "pretty",
+  "inventory": {
+    "restPages": 12,
+    "restPosts": 1,
+    "restRefusals": [],
+    "sitemapSource": "/sitemap.xml",
+    "sitemapPageUrls": 18,
+    "addedBySitemap": 5,
+    "merged": 18
+  },
+  "captured": {
+    "total": 18,
+    "byType": {
+      "page": 12,
+      "post": 1,
+      "sitemap": 5
+    },
+    "bySource": {
+      "rest": 13,
+      "sitemap": 5
+    }
+  },
+  "frontPageCaptured": true,
+  "offSiteRedirects": [],
+  "strandedNav": {},
+  "pages": {
+    "captured": 12,
+    "reported": 12
+  },
+  "posts": {
+    "captured": 1,
+    "reported": 1
+  },
+  "media": {
+    "reported": 122,
+    "collectionStatus": 200,
+    "available": true
+  },
+  "assets": {
+    "downloaded": 597,
+    "failed": 2,
+    "failures": {
+      "total": 2,
+      "byStatus": {
+        "404": 2
+      },
+      "byHost": {
+        "ambofoundation.org": 2
+      },
+      "sample": [
+        "HTTP 404 https://ambofoundation.org/wp-content/uploads/2026/09/cache-helper.txt",
+        "HTTP 404 https://ambofoundation.org/wp-content/uploads/2021/10/emily-morter-8xAA0f9yQnE-unsplash.jpg"
+      ]
+    }
+  },
+  "pageFetch": {
+    "failed": 0,
+    "failures": {
+      "total": 0,
+      "byStatus": {},
+      "byHost": {},
+      "sample": []
+    }
+  },
+  "declaredSelfHost": null,
+  "deWordPressed": {
+    "runtime": "clone-enhance.js",
+    "scriptTagsRemoved": 119,
+    "distinctScriptsRemoved": 16,
+    "inlineScriptsRemoved": 62,
+    "waypointHidingRulesRemoved": 18,
+    "headLinksRemoved": 193
+  },
+  "imageOptimization": {
+    "enabledPdfs": true,
+    "shrinkAllPdfs": false,
+    "maxPdfMb": 90,
+    "pdfsShrunk": 0,
+    "pdfsDeclined": 0,
+    "pdfsSkippedNoEncoder": 0,
+    "pdfsStillOverBudget": [],
+    "pdfBytesBefore": 0,
+    "pdfBytesAfter": 0,
+    "enabled": true,
+    "recodeAll": false,
+    "encoderAvailable": true,
+    "maxImageKb": 400,
+    "recoded": 40,
+    "declined": 0,
+    "skippedNoEncoder": 0,
+    "stillOverBudget": 1,
+    "collisions": 0,
+    "disambiguated": 0,
+    "nameCollisionsAvoided": 6,
+    "deadFontFaceRulesRemoved": 0,
+    "deadFontFaceSourcesRemoved": 0,
+    "bytesBefore": 37063880,
+    "bytesAfter": 12703910
+  },
+  "remainingExternalHosts": [],
+  "escapedPaths": [],
+  "ignoreHosts": [],
+  "forms": {
+    "pageCount": 11,
+    "pages": [
+      {
+        "localPath": "donor-dashboard/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "donation-failed/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "donation-confirmation/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "get-involved/index.html",
+        "forms": 0,
+        "plugin": true
+      },
+      {
+        "localPath": "contact/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "index.html",
+        "forms": 0,
+        "plugin": true
+      },
+      {
+        "localPath": "sample-page/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "project/projects/index.html",
+        "forms": 2,
+        "plugin": false
+      },
+      {
+        "localPath": "category/projects/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "project_category/projects/index.html",
+        "forms": 1,
+        "plugin": false
+      },
+      {
+        "localPath": "project_category/networking/index.html",
+        "forms": 1,
+        "plugin": false
+      }
+    ],
+    "truncated": 0,
+    "contactEmailsFound": []
+  },
+  "entries": [
+    {
+      "id": 202,
+      "type": "page",
+      "slug": "donor-dashboard",
+      "link": "https://ambofoundation.org/donor-dashboard/",
+      "title": "Donor Dashboard",
+      "localPath": "donor-dashboard/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 130679
+    },
+    {
+      "id": 201,
+      "type": "page",
+      "slug": "donation-failed",
+      "link": "https://ambofoundation.org/donation-failed/",
+      "title": "Donation Failed",
+      "localPath": "donation-failed/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 131181
+    },
+    {
+      "id": 200,
+      "type": "page",
+      "slug": "donation-confirmation",
+      "link": "https://ambofoundation.org/donation-confirmation/",
+      "title": "Donation Confirmation",
+      "localPath": "donation-confirmation/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 130737
+    },
+    {
+      "id": 71,
+      "type": "page",
+      "slug": "project-page",
+      "link": "https://ambofoundation.org/project-page/",
+      "title": "Projects",
+      "localPath": "project-page/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 210986
+    },
+    {
+      "id": 67,
+      "type": "page",
+      "slug": "gallery",
+      "link": "https://ambofoundation.org/gallery/",
+      "title": "Gallery",
+      "localPath": "gallery/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 175460
+    },
+    {
+      "id": 26,
+      "type": "page",
+      "slug": "about",
+      "link": "https://ambofoundation.org/about/",
+      "title": "About",
+      "localPath": "about/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 145308
+    },
+    {
+      "id": 24,
+      "type": "page",
+      "slug": "get-involved",
+      "link": "https://ambofoundation.org/get-involved/",
+      "title": "Get Involved",
+      "localPath": "get-involved/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 126791
+    },
+    {
+      "id": 22,
+      "type": "page",
+      "slug": "donate",
+      "link": "https://ambofoundation.org/donate/",
+      "title": "Donate",
+      "localPath": "donate/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 118498
+    },
+    {
+      "id": 16,
+      "type": "page",
+      "slug": "faq",
+      "link": "https://ambofoundation.org/faq/",
+      "title": "FAQ",
+      "localPath": "faq/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 135780
+    },
+    {
+      "id": 14,
+      "type": "page",
+      "slug": "contact",
+      "link": "https://ambofoundation.org/contact/",
+      "title": "Contact",
+      "localPath": "contact/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 280721
+    },
+    {
+      "id": 12,
+      "type": "page",
+      "slug": "home",
+      "link": "https://ambofoundation.org/",
+      "title": "Home",
+      "localPath": "index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 103263
+    },
+    {
+      "id": 2,
+      "type": "page",
+      "slug": "sample-page",
+      "link": "https://ambofoundation.org/sample-page/",
+      "title": "Sample Page",
+      "localPath": "sample-page/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 134171
+    },
+    {
+      "id": 342,
+      "type": "post",
+      "slug": "education",
+      "link": "https://ambofoundation.org/education/",
+      "title": "Backpack Project",
+      "localPath": "education/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "rest",
+      "bytes": 188228
+    },
+    {
+      "id": null,
+      "type": "sitemap",
+      "slug": "",
+      "link": "https://ambofoundation.org/project/projects/",
+      "title": "",
+      "localPath": "project/projects/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "sitemap",
+      "bytes": 173835
+    },
+    {
+      "id": null,
+      "type": "sitemap",
+      "slug": "",
+      "link": "https://ambofoundation.org/project/networking/",
+      "title": "",
+      "localPath": "project/networking/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "sitemap",
+      "bytes": 184364
+    },
+    {
+      "id": null,
+      "type": "sitemap",
+      "slug": "",
+      "link": "https://ambofoundation.org/category/projects/",
+      "title": "",
+      "localPath": "category/projects/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "sitemap",
+      "bytes": 161013
+    },
+    {
+      "id": null,
+      "type": "sitemap",
+      "slug": "",
+      "link": "https://ambofoundation.org/project_category/projects/",
+      "title": "",
+      "localPath": "project_category/projects/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "sitemap",
+      "bytes": 158110
+    },
+    {
+      "id": null,
+      "type": "sitemap",
+      "slug": "",
+      "link": "https://ambofoundation.org/project_category/networking/",
+      "title": "",
+      "localPath": "project_category/networking/index.html",
+      "parent": 0,
+      "menuOrder": 0,
+      "source": "sitemap",
+      "bytes": 158226
+    }
+  ],
+  "verdict": {
+    "ok": false,
+    "problems": [
+      "assets: 2 failed (2×HTTP 404); 2 of them on ambofoundation.org"
+    ]
+  }
+}

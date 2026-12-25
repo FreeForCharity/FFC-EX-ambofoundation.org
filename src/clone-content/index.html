@@ -1,0 +1,901 @@
+<style data-ffc="ua-defaults">:where(.ffc-clone) a{text-decoration:underline}:where(.ffc-clone) ul{list-style:disc;padding-inline-start:40px}:where(.ffc-clone) ol{list-style:decimal;padding-inline-start:40px}:where(.ffc-clone) :is(img,svg,video,canvas,audio,iframe,embed,object){display:inline;vertical-align:baseline}:where(.ffc-clone) *,:where(.ffc-clone) *::before,:where(.ffc-clone) *::after{border-width:medium;border-style:none}:where(.ffc-clone) :is(button,input,select,textarea){font:revert;letter-spacing:revert;color:revert}</style>
+<style id="et-builder-googlefonts-cached-inline">/* Original: https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic|Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic|Nova+Flat:regular|Quicksand:300,regular,500,600,700&#038;subset=latin,latin-ext&#038;display=swap *//* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aX8.ttf) format('truetype');}@font-face {font-family: 'Nova Flat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/novaflat/v26/QdVUSTc-JgqpytEbVeb0sCFg.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiAyp8kv8JHgFVrJJLmE0tMMPc.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmv1pVGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm21lVGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLufntF.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmg1hVGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmr19VGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15VGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm111VGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm81xVGdeL.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTufntF.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnedw.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1JlEA.ttf) format('truetype');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkKEo58i-xw.ttf) format('truetype');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o58i-xw.ttf) format('truetype');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkM0o58i-xw.ttf) format('truetype');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkCEv58i-xw.ttf) format('truetype');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkBgv58i-xw.ttf) format('truetype');}/* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aXw.woff) format('woff');}@font-face {font-family: 'Nova Flat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/novaflat/v26/QdVUSTc-JgqpytEbVeb0sCFj.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiAyp8kv8JHgFVrJJLmE0tMMPQ.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmv1pVGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm21lVGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLufntG.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmg1hVGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmr19VGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15VGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm111VGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm81xVGdeI.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTufntG.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnedA.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlEw.woff) format('woff');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1JlEw.woff) format('woff');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkKEo58i-xA.woff) format('woff');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o58i-xA.woff) format('woff');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkM0o58i-xA.woff) format('woff');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkCEv58i-xA.woff) format('woff');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkBgv58i-xA.woff) format('woff');}/* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aXo.woff2) format('woff2');}@font-face {font-family: 'Nova Flat';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/novaflat/v26/QdVUSTc-JgqpytEbVeb0sCFl.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiAyp8kv8JHgFVrJJLmE0tMMPI.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmv1pVGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm21lVGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLufntA.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmg1hVGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmr19VGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15VGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm111VGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: italic;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm81xVGdeO.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 100;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTufntA.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 200;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecg.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 800;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Poppins';font-style: normal;font-weight: 900;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1JlFQ.woff2) format('woff2');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 300;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkKEo58i-wg.woff2) format('woff2');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 400;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o58i-wg.woff2) format('woff2');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 500;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkM0o58i-wg.woff2) format('woff2');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 600;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkCEv58i-wg.woff2) format('woff2');}@font-face {font-family: 'Quicksand';font-style: normal;font-weight: 700;font-display: swap;src: url(%%BASE%%/_ffc-assets/fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkBgv58i-wg.woff2) format('woff2');}</style>
+<style id="global-styles-inline-css">
+.ffc-clone.ffc-clone{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.ffc-clone .wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}.ffc-clone.ffc-clone { --wp--style--global--content-size: 823px;--wp--style--global--wide-size: 1080px; }.ffc-clone :where(body) { margin: 0; }.ffc-clone .wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.ffc-clone .wp-site-blocks > .alignright { float: right; margin-left: 2em; }.ffc-clone .wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }.ffc-clone :where(.is-layout-flex){gap: 0.5em;}.ffc-clone :where(.is-layout-grid){gap: 0.5em;}.ffc-clone .is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.ffc-clone .is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.ffc-clone .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.ffc-clone .is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.ffc-clone .is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.ffc-clone .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.ffc-clone .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.ffc-clone .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}.ffc-clone .is-layout-flex{display: flex;}.ffc-clone .is-layout-flex{flex-wrap: wrap;align-items: center;}.ffc-clone .is-layout-flex > :is(*, .ffc-clone div){margin: 0;}.ffc-clone .is-layout-grid{display: grid;}.ffc-clone .is-layout-grid > :is(*, .ffc-clone div){margin: 0;}.ffc-clone{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}.ffc-clone.ffc-clone :where(.wp-element-button, .ffc-clone .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.ffc-clone .has-black-color{color: var(--wp--preset--color--black) !important;}.ffc-clone .has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.ffc-clone .has-white-color{color: var(--wp--preset--color--white) !important;}.ffc-clone .has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.ffc-clone .has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.ffc-clone .has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.ffc-clone .has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.ffc-clone .has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.ffc-clone .has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.ffc-clone .has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.ffc-clone .has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.ffc-clone .has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.ffc-clone .has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.ffc-clone .has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.ffc-clone .has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.ffc-clone .has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.ffc-clone .has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.ffc-clone .has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.ffc-clone .has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.ffc-clone .has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.ffc-clone .has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.ffc-clone .has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.ffc-clone .has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.ffc-clone .has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.ffc-clone .has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.ffc-clone .has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.ffc-clone .has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.ffc-clone .has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.ffc-clone .has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.ffc-clone .has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.ffc-clone .has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.ffc-clone .has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.ffc-clone .has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.ffc-clone .has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.ffc-clone .has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.ffc-clone .has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.ffc-clone .has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.ffc-clone .has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.ffc-clone .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.ffc-clone .has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.ffc-clone .has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.ffc-clone .has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.ffc-clone .has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.ffc-clone .has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.ffc-clone .has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.ffc-clone .has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.ffc-clone .has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.ffc-clone .has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.ffc-clone .has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.ffc-clone .has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.ffc-clone .has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.ffc-clone .has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.ffc-clone .has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.ffc-clone .has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='divi-style-css' href='%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/themes/Divi/style-static.min__ver-4-27-4.css' media='all' />
+<link rel="stylesheet" id="et-core-unified-tb-39-tb-53-12-cached-inline-styles" href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/et-cache/12/et-core-unified-tb-39-tb-53-12.min__ver-1796332093.css" />
+<link rel="stylesheet" id="et-core-unified-tb-39-tb-53-deferred-12-cached-inline-styles" href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/et-cache/12/et-core-unified-tb-39-tb-53-deferred-12.min__ver-1796332093.css" />
+<link rel='stylesheet' id='mediaelement-css' href='%%BASE%%/_ffc-assets/ambofoundation.org/wp-includes/js/mediaelement/mediaelementplayer-legacy.min__ver-4-2-17.css' media='all' />
+<link rel='stylesheet' id='wp-mediaelement-css' href='%%BASE%%/_ffc-assets/ambofoundation.org/wp-includes/js/mediaelement/wp-mediaelement.min__ver-7-2.css' media='all' />
+
+	<div id="page-container">
+<div id="et-boc" class="et-boc">
+			
+		<header class="et-l et-l--header">
+			<div class="et_builder_inner_content et_pb_gutters3"><div class="et_pb_section et_pb_section_0_tb_header et_section_regular et_pb_section--with-menu" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_0_tb_header et_pb_row--with-menu">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_0_tb_header  et_pb_css_mix_blend_mode_passthrough et-last-child et_pb_column--with-menu">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_menu et_pb_menu_0_tb_header et_pb_bg_layout_light  et_pb_text_align_right et_dropdown_animation_fade et_pb_menu--with-logo et_pb_menu--style-left_aligned">
+					
+					
+					
+					
+					<div class="et_pb_menu_inner_container clearfix">
+						<div class="et_pb_menu__logo-wrap">
+			  <div class="et_pb_menu__logo">
+				<img fetchpriority="high" decoding="async" width="500" height="394" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/Logo_sample.jpg" alt="" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/Logo_sample.jpg 500w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/Logo_sample-480x378.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) 500px, 100vw" class="wp-image-43" />
+			  </div>
+			</div>
+						<div class="et_pb_menu__wrap">
+							<div class="et_pb_menu__menu">
+								<nav class="et-menu-nav"><ul id="menu-mian-menu" class="et-menu nav"><li class="et_pb_menu_page_id-home menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-12 current_page_item menu-item-38"><a href="%%BASE%%/" aria-current="page">Home</a></li>
+<li class="et_pb_menu_page_id-26 menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="%%BASE%%/about/">About</a></li>
+<li class="et_pb_menu_page_id-71 menu-item menu-item-type-post_type menu-item-object-page menu-item-73"><a href="%%BASE%%/project-page/">Projects</a></li>
+<li class="et_pb_menu_page_id-24 menu-item menu-item-type-post_type menu-item-object-page menu-item-32"><a href="%%BASE%%/get-involved/">Get Involved</a></li>
+<li class="et_pb_menu_page_id-67 menu-item menu-item-type-post_type menu-item-object-page menu-item-75"><a href="%%BASE%%/gallery/">Gallery</a></li>
+<li class="et_pb_menu_page_id-14 menu-item menu-item-type-post_type menu-item-object-page menu-item-37"><a href="%%BASE%%/contact/">Contact</a></li>
+<li class="et_pb_menu_page_id-22 menu-item menu-item-type-post_type menu-item-object-page menu-item-33"><a href="%%BASE%%/donate/">Donate</a></li>
+</ul></nav>
+							</div>
+							
+							
+							<div class="et_mobile_nav_menu">
+				<div class="mobile_nav closed">
+					<span class="mobile_menu_bar"></span>
+				</div>
+			</div>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</header>
+	<div id="et-main-area">
+	
+<div>
+
+
+			
+				<article id="post-12" class="post-12 page type-page status-publish hentry">
+
+				
+					<div class="entry-content">
+					<div class="et-l et-l--post">
+			<div class="et_builder_inner_content et_pb_gutters3">
+		<div class="et_pb_section et_pb_section_0 et_pb_fullwidth_section et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_fullwidth_slider_0 et_pb_slider">
+				<div class="et_pb_slides">
+					<div class="et_pb_slide et_pb_slide_0 et_pb_bg_layout_dark et_pb_media_alignment_center et_pb_slider_with_overlay et-pb-active-slide" data-slide-id="et_pb_slide_0">
+				
+				<div class="et_pb_slide_overlay_container"></div>
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h1 class="et_pb_slide_title ffc-h2"><a href="%%BASE%%/about/">Lifting up Future Leaders</a></h1><div class="et_pb_slide_content"><p>Our goal is to guide students to advance through education and become leaders and role models for their communities.</p></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="%%BASE%%/about/" data-icon="&#x35;">About us</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_1 et_pb_bg_layout_dark et_pb_media_alignment_center et_pb_slider_with_overlay" data-slide-id="et_pb_slide_1">
+				
+				<div class="et_pb_slide_overlay_container"></div>
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="%%BASE%%/donate/">Helping disadvantaged Students excel in school </a></h2><div class="et_pb_slide_content"><p>Supporting students dedicated to academics through tutoring programs</p></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="%%BASE%%/donate/" data-icon="&#x35;">Donate Now</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_2 et_pb_bg_layout_dark et_pb_media_alignment_center" data-slide-id="et_pb_slide_2">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="%%BASE%%/gallery/">Acknowledging and celebrating hard work </a></h2><div class="et_pb_slide_content"><p>Encouraging students to prioritize their education through achievement awards</p></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="%%BASE%%/gallery/">See more</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_3 et_pb_bg_layout_dark et_pb_media_alignment_center" data-slide-id="et_pb_slide_3">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<div class="et_pb_slide_content"><p><span>The Purpose of Ambo Foundation is to provide academic support for underserved students as well as promoting academic interest among young children. Our vision is to guide students to advance through academics and become leaders and role models for their communities. </span></p></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="%%BASE%%/about/">Read More<span class="ffc-sr-only"> about About</span></a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			<div class="et_pb_slide et_pb_slide_4 et_pb_bg_layout_dark et_pb_media_alignment_center" data-slide-id="et_pb_slide_4">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<h2 class="et_pb_slide_title"><a href="%%BASE%%/contact/">Get Involved </a></h2><div class="et_pb_slide_content"><p><span style="font-weight: 400;">We believe together, we can lift and guide future leaders. No matter how small, any contribution is valuable. Let&#8217;s work together to empower the leaders of tomorrow </span></p></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="%%BASE%%/contact/">Projects</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			
+				</div>
+				
+			</div>
+			
+				
+				
+			</div><div class="et_pb_section et_pb_section_1 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_0 et_pb_equal_columns et_pb_gutters2">
+				<div class="et_pb_column et_pb_column_1_2 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_0  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2 style="text-align: center;">Our Mission</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_1  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p><span style="font-weight: 400;">We are a Non-profit Organization dedicated to youth development. Our mission is to provide academic support for students in impoverished, disadvantaged villages in Ethiopia to attend school and further their education. </span></p></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_2 et_pb_column_1  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_2  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2 style="text-align: center;">Our Goal</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_3  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p><span style="font-weight: 400;"></span></p>
+<p><span style="font-weight: 400;">Our goal is to nurture academic interest among students and encourage and empower young people in achieving their full potential through education. </span></p></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_1 et_pb_equal_columns et_pb_gutters2">
+				<div class="et_pb_column et_pb_column_3_5 et_pb_column_2  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_4  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span style="color: black;">About</span> Us</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_5  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Our long-term goal is to guide students to advance through academia and become leaders and role models for their communities.</p></div>
+			</div><div class="et_pb_button_module_wrapper et_pb_button_0_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_0 et_pb_bg_layout_light" href="%%BASE%%/about/">Learn more<span class="ffc-sr-only"> about About</span></a>
+			</div>
+			</div><div class="et_pb_column et_pb_column_2_5 et_pb_column_3  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_0">
+				
+				
+				
+				
+				<span class="et_pb_image_wrap "><img loading="lazy" decoding="async" width="1920" height="1282" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash.jpg" alt="" title="ben-white-83tkHLPgg2Q-unsplash" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-1280x855.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-980x654.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-480x321.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw" class="wp-image-250" /></span>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_2 et_pb_with_background et_section_regular section_has_divider et_pb_bottom_divider et_pb_top_divider" >
+				<div class="et_pb_top_inside_divider et-no-transition"></div>
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_2">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_4  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_6  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2 style="text-align: center;">Our Services</h2></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_3 et_pb_equal_columns et_pb_gutters2">
+				<div class="et_pb_column et_pb_column_1_3 et_pb_column_5  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_0  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap"><span class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone et-pb-icon"></span></span></div>
+					<div class="et_pb_blurb_container">
+						<h3 class="et_pb_module_header ffc-h4"><span>Tutoring</span></h3>
+						<div class="et_pb_blurb_description"><p><span style="font-weight: 400;">We work with teachers to provide tutoring services for students interested in seeking academic support.</span></p></div>
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_6  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_1  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap"><span class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone et-pb-icon"></span></span></div>
+					<div class="et_pb_blurb_container">
+						<h3 class="et_pb_module_header ffc-h4"><span>Networking</span></h3>
+						<div class="et_pb_blurb_description"><p><span style="font-weight: 400;">We work with college students to host networking events in which select college students from various departments attend and talk to young students. </span></p></div>
+					</div>
+				</div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_blurb et_pb_blurb_2  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					<div class="et_pb_main_blurb_image"><span class="et_pb_image_wrap"><span class="et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone et-pb-icon"></span></span></div>
+					<div class="et_pb_blurb_container">
+						<h3 class="et_pb_module_header ffc-h4"><span>Awards</span></h3>
+						<div class="et_pb_blurb_description"><p><span style="font-size: 18px;">At the end of each school year, we award students that rank top in their class as a way to encourage progress and acknowledge student achievement.</span><span style="font-weight: 400;"></span></p>
+<p><span style="font-weight: 400;"></span></p></div>
+					</div>
+				</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				<div class="et_pb_bottom_inside_divider et-no-transition"></div>
+			</div><div id="4-col-person-module" class="et_pb_section et_pb_section_3 day2-pm day2-pm3 et_section_regular section_has_divider et_pb_bottom_divider et_pb_top_divider" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_4">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_8  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_7  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span style="color: black;">Project</span> Highlights</h2></div>
+			</div><div class="et_pb_module et_pb_blog_0 et_pb_blog_grid_wrapper et_pb_bg_layout_light">
+					<div class="et_pb_blog_grid clearfix ">
+					
+					
+					
+					
+					<div class="et_pb_ajax_pagination_container">
+						<div class="et_pb_salvattore_content" data-columns>
+			<article id="post-342" class="et_pb_post clearfix et_pb_has_overlay et_pb_blog_item_0_0 post-342 post type-post status-publish format-standard has-post-thumbnail hentry category-projects">
+
+				<div class="et_pb_image_container"><a href="%%BASE%%/education/" class="entry-featured-image-url"><img loading="lazy" decoding="async" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2022/01/IMG-9fbc458053f7892d5908106303f357fc-V-400x250.jpg" alt="Backpack Project" class="" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2022/01/IMG-9fbc458053f7892d5908106303f357fc-V.jpg 479w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2022/01/IMG-9fbc458053f7892d5908106303f357fc-V-400x250.jpg 480w " sizes="(max-width:479px) 479px, 100vw "  width="400" height="250" /><span class="et_overlay"></span></a></div>
+														<h2 class="entry-title">
+													<a href="%%BASE%%/education/">Backpack Project</a>
+											</h2>
+				
+					<p class="post-meta"><span class="published">Oct 11, 2021</span></p><div class="post-content"><div class="post-content-inner"><p>https://www.youtube.com/watch?v=VJ5GANRrG1s&amp;t=3s Highlight of backpack...</p>
+</div><a href="%%BASE%%/education/" class="more-link">read more<span class="ffc-sr-only"> about Education</span></a></div>			
+			</article>
+				</div><div><div class="pagination clearfix">
+	<div class="alignleft"></div>
+	<div class="alignright"></div>
+</div></div></div>
+					</div>
+					 
+				</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_5">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_9  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_8  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span style="color: black;">Support Our Cause</span></h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_9  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><div>
+<p><b>We believe together we can help young people reach their potential. We can empower and guide future leaders that will lift their communities out of poverty. Support our cause and build the leaders of tomorrow.  </b></p>
+</div></div>
+			</div><div class="et_pb_button_module_wrapper et_pb_button_1_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_1 et_pb_bg_layout_light" href="%%BASE%%/donate/" target="_blank">Donate Now</a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				<div class="et_pb_bottom_inside_divider et-no-transition"></div>
+			</div><div id="3-col-box-testimonial" class="et_pb_section et_pb_section_4 day10-tst day10-tst2 et_pb_with_background et_section_regular section_has_divider et_pb_bottom_divider et_pb_top_divider" >
+				<div class="et_pb_top_inside_divider et-no-transition"></div>
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_6">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_10  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_code et_pb_code_0">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><style>
+.ffc-clone .day10-tst .et_pb_testimonial_portrait:before {
+    content: '“';
+    font-family: 'Playfair Display';
+    width: auto !important;
+    height: auto !important;
+    line-height: 100%;
+    box-shadow: none !important;
+}
+
+.ffc-clone /*Testimonials 2*/
+
+.day10-tst2 .et_pb_column_1_3:last-child {
+    margin-right: 0 !important;
+}
+
+.ffc-clone .day10-tst2 .et_pb_column_1_3 {
+    width: 28.6%;
+    margin-right: 7%;
+}
+
+.ffc-clone .day10-tst2 .et_pb_column_4_4 h2:after ,
+
+.ffc-clone .day10-tst2 .et_pb_column_4_4 .ffc-h2:after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 0;
+    border-top: 1px solid #eaeaea;
+    margin: 31px auto 13px;
+}
+
+.ffc-clone .day10-tst2 .et_pb_column_1_3 p.et_pb_member_position:after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 0;
+    border-top: 1px solid #eaeaea;
+    margin: 23px auto 12px;
+}
+
+.ffc-clone .day10-tst2 .et_pb_column_1_3 .et_pb_team_member_description:after {
+    content: "e033e033e033e033e033";
+   font-family: 'ETmodules' !important;
+    color: #2adc65;
+    display: block;
+    margin: 25px 0 -5px;
+    font-size: 16px;
+    overflow: hidden;
+}
+
+
+.ffc-clone .day10-tst2 .et_pb_column_1_3 .et_pb_team_member .et_pb_team_member_image{
+    max-width: 97px !important;
+}
+
+@media only screen and (min-width: 1930px){
+    .ffc-clone .day10-tst2 .et_pb_column_1_3 .et_pb_team_member{
+        padding: 60px !important;
+    }
+}
+@media only screen and (max-width: 980px){
+  
+    .ffc-clone #page-container .day10-tst2 .et_pb_row .et_pb_column_1_3:last-child{
+        margin-right: 0 !important;
+    }
+    .ffc-clone #page-container .day10-tst2 .et_pb_row .et_pb_column_1_3{
+        width: 32% !important;
+        margin-right: 2% !important;
+    }
+    .ffc-clone #page-container .day10-tst2 .et_pb_row{
+        width: 90% !important;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+
+
+    .ffc-clone #page-container .day10-tst2 .et_pb_row .et_pb_column_1_3 {
+        width: 100% !important;
+        margin-right: 0% !important;
+    }
+    .ffc-clone #page-container .day10-tst2 .et_pb_row .et_pb_column_1_3 .et_pb_team_member_description{
+        width: 100% !important;
+    }
+    }
+</style></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_7 et_pb_gutters2">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_11  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_10  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span>Gallery</span> </h2></div>
+			</div><div class="et_pb_module et_pb_gallery et_pb_gallery_0  et_pb_bg_layout_light et_pb_slider et_pb_gallery_fullwidth">
+				<div class="et_pb_gallery_items et_post_gallery clearfix" data-per_page="4"><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_0"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-scaled.webp" title="20210727_133047">
+					<img loading="lazy" decoding="async" width="2560" height="1670" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-scaled.webp" class="wp-image-504" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-1280x835.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-980x639.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_133047-480x313.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_1"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-g5e7c4bf9f_1280.jpg" title="children-g5e7c4bf9f_1280">
+					<img loading="lazy" decoding="async" width="1280" height="853" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-g5e7c4bf9f_1280.jpg" class="wp-image-351" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-g5e7c4bf9f_1280.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-g5e7c4bf9f_1280-980x653.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-g5e7c4bf9f_1280-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1280px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_2"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-scaled.jpg" title="pexels-eva-elijas-6956353">
+					<img loading="lazy" decoding="async" width="1707" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-scaled.jpg" class="wp-image-551" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-scaled.jpg 1707w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-1280x1920.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-980x1470.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-eva-elijas-6956353-480x720.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1707px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_3"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-scaled.webp" title="20210727_122218">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-scaled.webp" class="wp-image-491" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122218-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_4"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124312.jpg" title="20210727_124312">
+					<img loading="lazy" decoding="async" width="968" height="857" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124312.jpg" class="wp-image-496" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124312.jpg 968w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124312-480x425.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) 968px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_5"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-scaled.webp" title="20210727_115842">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-scaled.webp" class="wp-image-489" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_115842-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_6"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348.webp" title="20210727_132348">
+					<img loading="lazy" decoding="async" width="1624" height="1258" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348.webp" class="wp-image-502" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348.webp 1624w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348-1280x992.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348-980x759.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_132348-480x372.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1624px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_7"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-gabd1a196d_1280.jpg" title="children-gabd1a196d_1280">
+					<img loading="lazy" decoding="async" width="1280" height="853" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-gabd1a196d_1280.jpg" class="wp-image-353" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-gabd1a196d_1280.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-gabd1a196d_1280-980x653.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/children-gabd1a196d_1280-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1280px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_8"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1.jpg" title="IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1">
+					<img loading="lazy" decoding="async" width="1280" height="960" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1.jpg" class="wp-image-529" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1-980x735.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-e1d5e0301d2f33badf2b1ae1ff71f8dd-V1-480x360.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1280px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_9"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart.webp" title="people-holding-rubber-heart">
+					<img loading="lazy" decoding="async" width="1500" height="1001" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart.webp" class="wp-image-141" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart.webp 1500w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart-1280x854.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart-980x654.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-holding-rubber-heart-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1500px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_10"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320.webp" title="20210727_122320">
+					<img loading="lazy" decoding="async" width="1438" height="1610" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320.webp" class="wp-image-492" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320.webp 1438w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320-1-1280x1433.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320-1-980x1097.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_122320-1-480x537.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1438px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_11"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-scaled.webp" title="20210712_115543">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-scaled.webp" class="wp-image-505" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115543-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_12"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-scaled.webp" title="20210727_121601">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-scaled.webp" class="wp-image-490" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_121601-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_13"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-scaled.webp" title="20210712_121441">
+					<img loading="lazy" decoding="async" width="2560" height="2221" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-scaled.webp" class="wp-image-509" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-1280x1111.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-980x850.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121441-480x416.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_14"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash.jpg" title="kobu-agency-kI1iR7l55FM-unsplash">
+					<img loading="lazy" decoding="async" width="1920" height="1280" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash.jpg" class="wp-image-121" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash-1280x853.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash-980x653.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/kobu-agency-kI1iR7l55FM-unsplash-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_15"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420.webp" title="20210727_130420">
+					<img loading="lazy" decoding="async" width="1398" height="1457" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420.webp" class="wp-image-501" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420.webp 1398w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420-1280x1334.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420-980x1021.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_130420-480x500.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1398px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_16"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-scaled.webp" title="20210727_124311">
+					<img loading="lazy" decoding="async" width="2560" height="1997" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-scaled.webp" class="wp-image-495" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-1280x999.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-980x764.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_124311-480x374.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_17"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-scaled.webp" title="20210712_121937">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-scaled.webp" class="wp-image-513" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121937-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_18"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-stacking-hands-together-park.webp" title="people-stacking-hands-together-park">
+					<img loading="lazy" decoding="async" width="1000" height="667" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-stacking-hands-together-park.webp" class="wp-image-142" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-stacking-hands-together-park.webp 1000w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-stacking-hands-together-park-980x654.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/people-stacking-hands-together-park-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1000px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_19"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094.jpg" title="pexels-miguel-á-padriñán-194094">
+					<img loading="lazy" decoding="async" width="1920" height="1276" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094.jpg" class="wp-image-563" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094-1280x851.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094-980x651.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-miguel-a-padrinan-194094-480x319.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_20"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash.jpg" title="katt-yukawa-K0E6E0a0R3A-unsplash">
+					<img loading="lazy" decoding="async" width="1920" height="1280" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash.jpg" class="wp-image-163" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash-1280x853.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash-980x653.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/katt-yukawa-K0E6E0a0R3A-unsplash-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_21"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-scaled.jpg" title="pexels-akela-photography-448877">
+					<img loading="lazy" decoding="async" width="2560" height="1696" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-scaled.jpg" class="wp-image-561" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-scaled.jpg 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-1280x848.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-980x649.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akela-photography-448877-480x318.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_22"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-scaled.webp" title="20210727_125123">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-scaled.webp" class="wp-image-499" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210727_125123-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_23"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash.jpg" title="brett-jordan-erLrY4aKztg-unsplash">
+					<img loading="lazy" decoding="async" width="1920" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash.jpg" class="wp-image-160" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash-1280x960.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash-980x735.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/brett-jordan-erLrY4aKztg-unsplash-480x360.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_24"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-scaled.jpg" title="Photo by polina kovaleva">
+					<img loading="lazy" decoding="async" width="1708" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-scaled.jpg" class="wp-image-554" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-scaled.jpg 1708w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-1280x1919.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-980x1469.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-polina-kovaleva-6185549-480x719.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1708px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_25"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-scaled.webp" title="20210712_115554">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-scaled.webp" class="wp-image-507" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_115554-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_26"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-scaled.jpg" title="pexels-julia-m-cameron-4144101">
+					<img loading="lazy" decoding="async" width="1709" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-scaled.jpg" class="wp-image-556" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-scaled.jpg 1709w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-1280x1917.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-980x1468.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-julia-m-cameron-4144101-480x719.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1709px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_27"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-scaled.jpg" title="pexels-olya-kobruseva-5238695">
+					<img loading="lazy" decoding="async" width="1707" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-scaled.jpg" class="wp-image-553" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-scaled.jpg 1707w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-1280x1920.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-980x1470.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-olya-kobruseva-5238695-480x720.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1707px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_28"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-scaled.webp" title="pexels-tuesday-temptation-833317">
+					<img loading="lazy" decoding="async" width="1707" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-scaled.webp" class="wp-image-557" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-scaled.webp 1707w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-1280x1920.webp 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-980x1470.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-tuesday-temptation-833317-480x720.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1707px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_29"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-scaled.webp" title="pexels-akın-akdağ-7990022">
+					<img loading="lazy" decoding="async" width="1845" height="2560" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-scaled.webp" class="wp-image-558" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-scaled.webp 1845w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-1280x1776.webp 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-980x1360.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-akin-akdag-7990022-480x666.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1845px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_30"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-scaled.webp" title="20210712_121447">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-scaled.webp" class="wp-image-510" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121447-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_31"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-scaled.webp" title="20210712_121734">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-scaled.webp" class="wp-image-512" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121734-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_32"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-5179b65c36996a80489cd953617f65ac-V-1.jpg" title="IMG-5179b65c36996a80489cd953617f65ac-V-1">
+					<img loading="lazy" decoding="async" width="1280" height="960" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-5179b65c36996a80489cd953617f65ac-V-1.jpg" class="wp-image-530" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-5179b65c36996a80489cd953617f65ac-V-1.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-5179b65c36996a80489cd953617f65ac-V-1-980x735.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/IMG-5179b65c36996a80489cd953617f65ac-V-1-480x360.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1280px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_33"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-scaled.webp" title="20210712_121501">
+					<img loading="lazy" decoding="async" width="2560" height="1440" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-scaled.webp" class="wp-image-511" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-scaled.webp 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-1280x720.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-980x551.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_121501-480x270.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_34"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-scaled.jpg" title="pexels-rfstudio-3059749">
+					<img loading="lazy" decoding="async" width="2560" height="1708" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-scaled.jpg" class="wp-image-555" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-scaled.jpg 2560w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-1280x854.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-980x654.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/pexels-rfstudio-3059749-480x320.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_35"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash.jpg" title="ben-white-83tkHLPgg2Q-unsplash">
+					<img loading="lazy" decoding="async" width="1920" height="1282" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash.jpg" class="wp-image-250" srcset="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash.jpg 1920w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-1280x855.jpg 1280w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-980x654.jpg 980w, %%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/10/ben-white-83tkHLPgg2Q-unsplash-480x321.jpg 480w" sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1920px, 100vw"  alt=""/>
+					
+				</a>
+				</div></div><div class="et_pb_gallery_item et_pb_bg_layout_light et_pb_gallery_item_0_36"><div class="et_pb_gallery_image landscape">
+					<a href="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_131106.heic" title="20210712_131106">
+					<img decoding="async" src="%%BASE%%/_ffc-assets/ambofoundation.org/wp-content/uploads/2021/12/20210712_131106.heic" class="wp-image-515"  alt=""/>
+					
+				</a>
+				</div></div></div></div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div id="4-col-person-module" class="et_pb_section et_pb_section_5 day2-pm day2-pm3 et_section_regular section_has_divider et_pb_bottom_divider et_pb_top_divider" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_8">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_12  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_11  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span style="color: black;">Make an </span>Impact</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_12  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Unlike many of us, children in impoverished villages in Ethiopia lack many resources for learning. Make an impact by providing them an opportunity to change their lives.</p></div>
+			</div><div class="et_pb_button_module_wrapper et_pb_button_2_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_2 et_pb_bg_layout_light" href="%%BASE%%/get-involved/">Get Involved</a>
+			</div><div class="et_pb_button_module_wrapper et_pb_button_3_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_3 et_pb_bg_layout_light" href="%%BASE%%/donate/">Donate Now </a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				<div class="et_pb_bottom_inside_divider et-no-transition"></div>
+			</div><div id="3-col-box-testimonial" class="et_pb_section et_pb_section_6 day10-tst day10-tst2 et_pb_with_background et_section_regular section_has_divider et_pb_bottom_divider et_pb_top_divider" >
+				<div class="et_pb_top_inside_divider et-no-transition"></div>
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_9">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_13  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_13  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2><span>Contact</span> Us</h2></div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_1">
+				
+				
+				
+				
+				<div class="et_pb_code_inner">[forminator_form id="10"]</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</div>
+						</div>
+
+				
+				</article>
+
+			
+
+</div>
+
+	<div class="et-l et-l--footer">
+			<div class="et_builder_inner_content et_pb_gutters3"><div class="et_pb_section et_pb_section_0_tb_footer et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_0_tb_footer">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_0_tb_footer  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_0_tb_footer  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p><span>2021 Nefsa Ambo | All rights Reserved | Designed &amp; Developed by </span><a href="https://onlineimpacts.org/">Online Impacts</a></p></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</div>
+		</div>
+
+			
+		</div>
+		</div>
+
+			
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<div id="ffc-standard-footer" style="clear:both;font-size:14px;line-height:1.6;text-align:center;padding:14px 12px;position:relative;z-index:1"><nav aria-label="Policies" style="margin-bottom:6px">Privacy PolicyCookie PolicyTerms of ServiceDonation PolicyVulnerability DisclosureSecurity Acknowledgements<a href="https://github.com/FreeForCharity/FFC-EX-ambofoundation.org#manage-this-site" rel="noopener" style="color:inherit;text-decoration:underline;margin:0 .5em">Manage this site</a></nav><p style="margin:0">&copy; 2026 | Supported by <a href="https://freeforcharity.org" style="color:inherit;text-decoration:underline">Free For Charity</a> | <a href="#" id="ffc-cookie-settings" style="color:inherit;text-decoration:underline">Cookie settings</a></p></div><div id="ffc-cookie-notice" role="dialog" aria-label="Cookie notice" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:640px;margin:0 auto;background:#fff;color:#222;border:1px solid rgba(0,0,0,.2);border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.2);padding:14px 16px;font-size:14px;line-height:1.5"><p style="margin:0 0 10px">This site uses cookies it needs to work and, with your consent, cookies that help us understand how visitors use it. See our Cookie Policy.</p><button type="button" data-ffc-consent="accept" style="margin-right:8px!important;padding:6px 14px!important;border:0!important;border-radius:4px!important;background:#333!important;color:#fff!important;cursor:pointer;font:inherit;opacity:1!important;visibility:visible!important">Accept</button><button type="button" data-ffc-consent="decline" style="padding:6px 14px!important;border:1px solid #222!important;border-radius:4px!important;background:#fff!important;color:#222!important;cursor:pointer;font:inherit;opacity:1!important;visibility:visible!important">Decline</button></div>
