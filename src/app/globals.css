@@ -555,9 +555,13 @@ body .ffc-clone .et_pb_post_title_0 .et_pb_title_container p {
 }
 
 /*
- * Post and archive pages. Divi keys these rules on classes of <body>, which the
- * capture moves onto .ffc-clone itself, so its own selectors no longer match.
+ * Divi keys these rules on classes of <body>, which the capture moves onto
+ * .ffc-clone itself, so its own selectors no longer match. Without them phones
+ * get an empty strip above the header and post pages touch its lower edge.
  */
+body .ffc-clone.et-tb-has-header #page-container {
+  padding-top: 0;
+}
 body .ffc-clone #et-main-area > div > .container {
   padding-top: 58px;
 }
@@ -573,4 +577,21 @@ body .ffc-clone #et-main-area > div > .container {
     margin: 0;
     width: 21%;
   }
+}
+@media (min-width: 981px) {
+  body .ffc-clone.et_right_sidebar #left-area {
+    float: left;
+    padding-right: 5.5%;
+  }
+  body .ffc-clone.et_right_sidebar #sidebar {
+    float: left;
+    padding-left: 30px;
+    width: 20.875%;
+  }
+}
+body .ffc-clone.et_button_no_icon .et_pb_button::after {
+  display: none;
+}
+body .ffc-clone.et_button_no_icon .et_pb_button:hover {
+  padding: 0.3em 1em !important;
 }
