@@ -23,7 +23,7 @@
  *
  *   node scripts/ffc-wrap-policy-pages.mjs [outDir]       (default: out)
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -198,6 +198,57 @@ function titleOf(html) {
   return m ? m[1].trim() : null;
 }
 
+/** `value` as Next.js writes it inside a self.__next_f.push string. */
+function inFlight(value) {
+  const plain = String(value)
+    .replace(/&quot;/g, '"')
+    .replace(/&#(?:39|x27);/gi, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+  return JSON.stringify(JSON.stringify(plain))
+    .slice(1, -1)
+    .replace(/[&<>]/g, (c) => `\\u00${c.charCodeAt(0).toString(16)}`);
+}
+
+function attrOf(html, tagPattern, attr) {
+  const tag = tagPattern.exec(String(html));
+  const m = tag && new RegExp(`\\b${attr}=(["'])([\\s\\S]*?)\\1`, 'i').exec(tag[0]);
+  return m ? m[2] : null;
+}
+
+/**
+ * A shell that is itself a Next.js page puts its own title, description and
+ * canonical back when it hydrates, so every policy page read "Home" in the
+ * browser tab and told search engines it was the home page. Give the shell's
+ * script data the policy page's values. A WordPress shell has no such data.
+ */
+function swapFlightMetadata(out, shell, policy) {
+  const values = [
+    (h) => titleOf(h),
+    (h) => attrOf(h, /<meta\b[^>]*name=["']description["'][^>]*>/i, 'content'),
+    (h) => attrOf(h, /<link\b[^>]*rel=["']canonical["'][^>]*>/i, 'href'),
+  ].map((read) => [read(shell), read(policy)]);
+  return out.replace(
+    /<script\b[^>]*>\s*self\.__next_f\.push\([\s\S]*?<\/script\b[^>]*>/gi,
+    (script) =>
+      script.replace(
+        /(\\"(?:children|content|href)\\":)(\\"(?:\\\\\\"|[^"\\]|\\(?!"))*\\")/g,
+        (whole, key, value) => {
+          const hit = values.find(([from, to]) => from && to && value === inFlight(from));
+          return hit ? key + inFlight(hit[1]) : whole;
+        },
+      ),
+  );
+}
+
+/** The shell's menu marks Home as the page you are on. */
+function unmarkCurrentPage(html) {
+  return html
+    .replace(/\s(?:current-menu-item|current_page_item)(?=[\s"'])/g, '')
+    .replace(/\saria-current=(["'])page\1/g, '');
+}
+
 /**
  * Put `policyHtml`'s content into `shellHtml` (the clone's home page).
  * Returns null when either page lacks a usable region, so the caller keeps
@@ -217,7 +268,7 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
     `line-height:1.7">${body}</div>`;
   // Lift only the shell's own URLs; the policy body's links are root-relative.
   let out =
-    liftRelativeUrls(shell.slice(0, region[0]), depth) +
+    unmarkCurrentPage(liftRelativeUrls(shell.slice(0, region[0]), depth)) +
     block +
     liftRelativeUrls(shell.slice(region[1]), depth);
   const title = titleOf(policyHtml);
@@ -233,6 +284,7 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
     out,
     /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script\b[^>]*>/gi,
   );
+  out = swapFlightMetadata(out, shell, policyHtml);
   if (route) {
     out = out.replace(
       /<\/title>/i,
@@ -275,9 +327,34 @@ export function wrapPolicyPages(outDir) {
   return done;
 }
 
+/**
+ * Give the not-found page the site's own header and menu, and drop the two
+ * copies of it that Next.js exports as ordinary pages answering 200.
+ */
+export function wrapNotFoundPage(outDir) {
+  const [shellPath, page] = ['index.html', '404.html'].map((f) => join(outDir, f));
+  if (!existsSync(shellPath) || !existsSync(page)) return false;
+  const html = readFileSync(page, 'utf8');
+  if (html.includes(`id="${WRAP_MARKER}"`) || !isNextBuilt(html)) return false;
+  const wrapped = wrapPolicyPage(readFileSync(shellPath, 'utf8'), html, '', 0);
+  if (!wrapped) return false;
+  const noindex = '<meta name="robots" content="noindex, nofollow">';
+  writeFileSync(
+    page,
+    wrapped
+      .replace(/<meta\b[^>]*name=["'](?:robots|googlebot)["'][^>]*>/gi, '')
+      .replace(/<\/title>/i, `</title>${noindex}`),
+  );
+  for (const twin of ['404', '_not-found']) {
+    rmSync(join(outDir, twin), { recursive: true, force: true });
+  }
+  return true;
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const outDir = resolve(process.argv[2] || 'out');
   const done = wrapPolicyPages(outDir);
+  if (wrapNotFoundPage(outDir)) done.push('404');
   console.log(
     `[ffc-wrap-policy-pages] ${done.length ? done.join(', ') : 'no policy pages'} wrapped in the site's own design`,
   );

@@ -477,11 +477,13 @@ body .ffc-clone .et_pb_gallery_fullwidth .et_pb_gallery_image img {
 
 /* Email blocks that stand in for the source site's forms. */
 .ffc-clone .ambo-email-block {
+  background: #fff;
+  border-radius: 8px;
   font-size: 18px;
   line-height: 1.6;
   margin: 0 auto;
   max-width: 640px;
-  padding: 1.5rem 0;
+  padding: 1.5rem;
   text-align: center;
 }
 .ffc-clone .ambo-email-block p {
@@ -494,4 +496,102 @@ body .ffc-clone .ambo-email-block a.ambo-email-button {
   display: inline-block;
   font-weight: 700;
   padding: 10px 28px;
+}
+
+/*
+ * Divi's scripts lay out the blog card and the photo grid, and hide both until
+ * they have run. The capture drops the scripts, so lay them out here.
+ */
+body .ffc-clone .et_pb_blog_grid .et_pb_salvattore_content[data-columns] .et_pb_post {
+  opacity: 1;
+}
+@media (min-width: 768px) {
+  body .ffc-clone .et_pb_blog_grid .et_pb_salvattore_content .et_pb_post {
+    width: 47%;
+  }
+}
+@media (min-width: 981px) {
+  body .ffc-clone .et_pb_blog_grid .et_pb_salvattore_content .et_pb_post {
+    width: 29.666%;
+  }
+}
+body .ffc-clone .et_pb_gallery_grid.et_pb_gallery {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  width: 100%;
+}
+body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_items {
+  display: grid;
+  gap: 24px 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 768px) {
+  body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_items {
+    gap: 40px 32px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 981px) {
+  body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_items {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_items::before,
+body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_items::after,
+body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_pagination {
+  display: none;
+}
+body .ffc-clone .et_pb_gallery_grid .et_pb_gallery_item.et_pb_grid_item {
+  display: block !important;
+  float: none;
+  margin: 0 !important;
+  width: auto !important;
+}
+/* Dark text on the dark photo at the top of the gallery page. */
+body .ffc-clone .et_pb_post_title_0 .et_pb_title_container h1,
+body .ffc-clone .et_pb_post_title_0 .et_pb_title_container p {
+  color: #fff;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.9);
+}
+
+/*
+ * Divi keys these rules on classes of <body>, which the capture moves onto
+ * .ffc-clone itself, so its own selectors no longer match. Without them phones
+ * get an empty strip above the header and post pages touch its lower edge.
+ */
+body .ffc-clone.et-tb-has-header #page-container {
+  padding-top: 0;
+}
+body .ffc-clone #et-main-area > div > .container {
+  padding-top: 58px;
+}
+@media (min-width: 981px) {
+  body .ffc-clone.single-project #left-area {
+    float: left;
+    margin-right: 9%;
+    width: 70% !important;
+  }
+  body .ffc-clone.single-project .et_project_meta {
+    border-bottom: 0;
+    float: left;
+    margin: 0;
+    width: 21%;
+  }
+}
+@media (min-width: 981px) {
+  body .ffc-clone.et_right_sidebar #left-area {
+    float: left;
+    padding-right: 5.5%;
+  }
+  body .ffc-clone.et_right_sidebar #sidebar {
+    float: left;
+    padding-left: 30px;
+    width: 20.875%;
+  }
+}
+body .ffc-clone.et_button_no_icon .et_pb_button::after {
+  display: none;
+}
+body .ffc-clone.et_button_no_icon .et_pb_button:hover {
+  padding: 0.3em 1em !important;
 }

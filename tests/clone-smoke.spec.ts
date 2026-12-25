@@ -61,6 +61,21 @@ for (const path of PAGES) {
   })
 }
 
+test('a policy page keeps its own title once its scripts have run', async ({ page }) => {
+  await page.goto('/privacy-policy/', { waitUntil: 'networkidle' })
+  await expect(page).toHaveTitle(/^Privacy Policy/)
+  for (const link of await page.locator('link[rel="canonical"]').all()) {
+    expect(await link.getAttribute('href')).toContain('privacy-policy')
+  }
+})
+
+test('a missing address answers 404 with the site menu', async ({ page }) => {
+  const res = await page.goto('/no/such-page/')
+  expect(res?.status()).toBe(404)
+  await expect(page).toHaveTitle(/^Page Not Found/)
+  await expect(page.locator('.et-l--header a[href$="/contact/"]').first()).toBeAttached()
+})
+
 test('the phone menu opens with links at 390px', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
@@ -77,4 +92,16 @@ test('the home page sliders step through every slide', async ({ page }) => {
     await expect(slides.nth(1)).toBeVisible()
     await expect(slides.first()).toBeHidden()
   }
+})
+
+test('the gallery page and the home page project card show their content', async ({ page }) => {
+  await page.goto('/gallery/')
+  const photos = page.locator('.et_pb_gallery_grid .et_pb_gallery_item')
+  await expect(photos).toHaveCount(27)
+  await expect(photos.first()).toBeVisible()
+  await expect(photos.last()).toBeVisible()
+
+  // The capture hid this card with opacity, which toBeVisible() does not notice.
+  await page.goto('/')
+  await expect(page.locator('.et_pb_blog_grid .et_pb_post')).toHaveCSS('opacity', '1')
 })
