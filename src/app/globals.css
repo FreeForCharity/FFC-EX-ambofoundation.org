@@ -595,3 +595,52 @@ body .ffc-clone.et_button_no_icon .et_pb_button::after {
 body .ffc-clone.et_button_no_icon .et_pb_button:hover {
   padding: 0.3em 1em !important;
 }
+
+/*
+ * Tablet and phone faults that the WordPress original has too: a row that stays
+ * 770px tall under a shorter photo, white headings on white, and an email
+ * address broken over three lines.
+ */
+@media (max-width: 1199px) {
+  body .ffc-clone .et_pb_section_4 .et_pb_row_7.et_pb_row {
+    min-height: 0;
+    padding-bottom: 40px !important;
+  }
+  /* One height for every slide, so the page below does not jump. */
+  body .ffc-clone .et_pb_section_4 .et_pb_gallery_fullwidth .et_pb_gallery_image img {
+    aspect-ratio: 3 / 2;
+    max-height: none;
+    width: 100%;
+  }
+}
+@media (min-width: 981px) and (max-width: 1199px) {
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_1 {
+    position: relative;
+    z-index: 3;
+  }
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_1 .et_pb_column_inner_1 {
+    margin-right: 4% !important;
+    width: 64% !important;
+  }
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_1 .et_pb_column_inner_2 {
+    margin-right: 0 !important;
+    width: 32% !important;
+  }
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_1 .et_pb_column_empty {
+    display: none;
+  }
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_1 a {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
+@media (min-width: 768px) and (max-width: 980px) {
+  body .ffc-clone .et_pb_section_2.et_pb_top_divider {
+    padding-top: 90px;
+  }
+}
+@media (max-width: 980px) {
+  body .ffc-clone .et_section_specialty .et_pb_row_inner_0 .et_pb_text {
+    text-align: center;
+  }
+}
