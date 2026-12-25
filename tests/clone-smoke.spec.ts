@@ -8,6 +8,12 @@ const PAGES: string[] = [
   '/contact/',
   '/donate/',
   '/education/',
+  '/gallery/',
+  '/get-involved/',
+  '/project-page/',
+  '/project/networking/',
+  '/project-category/networking/',
+  '/category/projects/',
   '/privacy-policy/',
   '/cookie-policy/',
   '/terms-of-service/',
@@ -60,4 +66,15 @@ test('the phone menu opens with links at 390px', async ({ page }) => {
   await page.goto('/')
   await page.locator('.mobile_menu_bar:visible').first().click()
   await expect(page.locator('.et_mobile_menu a:visible').first()).toBeVisible()
+})
+
+test('the home page sliders step through every slide', async ({ page }) => {
+  await page.goto('/')
+  for (const selector of ['.et_pb_fullwidth_slider_0', '.et_pb_gallery_0']) {
+    const slides = page.locator(`${selector} .et_pb_slide, ${selector} .et_pb_gallery_item`)
+    await expect(slides.first()).toBeVisible()
+    await page.locator(`${selector} .et-pb-arrow-next`).dispatchEvent('click')
+    await expect(slides.nth(1)).toBeVisible()
+    await expect(slides.first()).toBeHidden()
+  }
 })
