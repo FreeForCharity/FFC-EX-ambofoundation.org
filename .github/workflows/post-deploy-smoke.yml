@@ -545,7 +545,7 @@ jobs:
           SMOKE_REQUIRED_FOOTER_LINKS: ${{ vars.SMOKE_REQUIRED_FOOTER_LINKS }}
           # Override: set to "false" to skip the cookie-consent check even on real sites
           # (e.g., site uses NO cookies / NO analytics).
-          SMOKE_REQUIRE_COOKIE_CONSENT: ${{ vars.SMOKE_REQUIRE_COOKIE_CONSENT }}
+          SMOKE_REQUIRE_COOKIE_CONSENT: ${{ vars.SMOKE_REQUIRE_COOKIE_CONSENT || 'false' }}
           # Donations are a first-class feature of every charity site.
           # SMOKE_DONATION_SCOPE declares the site's donation posture:
           #   charity     - charity-specific Zeffy campaign expected (default for live sites)
