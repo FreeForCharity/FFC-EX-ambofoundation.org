@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Get Involved',
     description:
-      'Get Involved Make an Impact Want to design your own project to help disadvantaged students and see it through? Connect with us to make an impact. Help us to ...',
+      'Help Ambo Foundation support students in Ethiopia: share a project idea, volunteer or give.',
     path: '/get-involved/',
   }),
 }

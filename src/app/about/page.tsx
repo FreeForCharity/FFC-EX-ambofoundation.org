@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: 'About',
     description:
-      '@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF90aXRsZSIsInNldHRpbmdzIjp7ImJlZm9yZSI6IiIsImFmdGVyIjoiIn19@ Our Vision The Purpose of Ambo Foundation is to ...',
+      'The vision and services of Ambo Foundation: tutoring, networking and awards that help students succeed.',
     path: '/about/',
   }),
 }

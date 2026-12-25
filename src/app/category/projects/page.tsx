@@ -7,8 +7,7 @@ import { pageMetadata } from '@/lib/pageMetadata'
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Projects',
-    description:
-      'Backpack Project by admin | Oct 11, 2021 | Projects Highlight of backpack distribution at Baranda Elementary school, Heraro Elementary school, and Heraro…',
+    description: 'Projects by Ambo Foundation for students in Ethiopia.',
     path: '/category/projects/',
   }),
 }

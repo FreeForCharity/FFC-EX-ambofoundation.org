@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { siteConfig, siteUrl } from '@/lib/site.config'
 import { pageMetadata } from '@/lib/pageMetadata'
 import ContactDetails from '@/components/policy/ContactDetails'
-import ContactEmail from '@/components/policy/ContactEmail'
 import SupportingOrgDisclosure from '@/components/policy/SupportingOrgDisclosure'
+import ContactEmail from '@/components/policy/ContactEmail'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Privacy Policy',
@@ -22,7 +22,7 @@ export default function PrivacyPolicy() {
             <strong>Privacy Policy</strong>
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <em>Effective Date: 08-30-2026</em>
+            <em>Effective Date: 12-24-2026</em>
           </p>
 
           {/* Section 1 */}
@@ -77,71 +77,29 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
 
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.1. Cookies</strong>
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            The Cookie Policy on this site lists the cookies we use, what each one is for, how long
-            it lasts and how to turn off the optional ones. This site has no visitor comments and no
-            sign-in, so it sets no cookies for either.
-          </p>
-
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.2. Microsoft Forms - Application Forms</strong>
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            We use Microsoft Forms (forms.office.com) for our charity application process. When you
-            submit an application through our website:
-          </p>
           <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Data Collected:</strong> Information you provide in the application form
-              (name, email, organization details, etc.)
+              <strong>What you send us:</strong> If you email us, we receive your email address and
+              whatever you choose to tell us.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Third-Party Processing:</strong> Microsoft Forms is a service provided by
-              Microsoft Corporation. Your form submissions are processed according to
-              Microsoft&apos;s privacy policies.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Additional Third-Party Services:</strong> Microsoft Forms may use additional
-              services (including HubSpot) for form analytics and feedback collection. These are
-              controlled by Microsoft, not {siteConfig.name}.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Privacy Policy:</strong> Review Microsoft&apos;s privacy practices at{' '}
-              <a
-                href="https://privacy.microsoft.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#0062cc] underline"
-              >
-                https://privacy.microsoft.com/
-              </a>
+              <strong>Server records:</strong> The hosting providers described in section 2 record
+              the requests they serve, such as your IP address and the page you asked for.
             </li>
           </ul>
-
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500] mt-[1em]">
-            <strong>3.3. Embedded Content from Other Websites</strong>
+          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
+            This website has no forms that send your details from the page, no sign-in, no visitor
+            comments, no analytics and no advertising. It sets no cookies; see our{' '}
+            <Link href="/cookie-policy" className="text-[#0062cc] underline">
+              Cookie Policy
+            </Link>
+            .
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Articles on this site may include embedded content (e.g., videos, images, articles).
-            Embedded content from other websites behaves as if you have visited the other website
-            directly. These websites may:
+            Two project pages show a YouTube video from YouTube&apos;s no-cookie address. YouTube
+            (Google) receives your IP address when such a page loads, and may store data on your
+            device once you play the video.
           </p>
-          <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Collect data about you.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">Use cookies.</li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Embed additional third-party tracking.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Monitor your interaction with the embedded content, including tracking your
-              interaction if you have an account and are logged in to that website.
-            </li>
-          </ul>
 
           {/* Section 4 */}
           <ol className="list-decimal list-inside pb-[1em]" start={4}>
@@ -152,28 +110,17 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            We use the collected information for various purposes:
+            We use this information to:
           </p>
           <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Operate and Maintain Our Website:</strong> Ensuring smooth functionality
-              and user experience.
+              Answer your questions and requests.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Improve Customer Service:</strong> Your information helps us respond to
-              your requests and support needs more efficiently.
+              Follow up on the volunteering, project idea or giving you contacted us about.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Personalize User Experience:</strong> Understanding how our users utilize
-              the services and resources provided.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Process Transactions:</strong> Information provided during transactions is
-              used strictly for order processing.
-            </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>To Send Periodic Emails:</strong> Using the email address to send information
-              and updates pertaining to your interests.
+              Keep this website running and secure.
             </li>
           </ul>
 
@@ -193,7 +140,7 @@ export default function PrivacyPolicy() {
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>Service Providers:</strong> We may share your information with third-party
               service providers to help us operate our website or administer activities on our
-              behalf, such as sending out newsletters or surveys.
+              behalf.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>Legal Obligations:</strong> We may disclose your information if required to do
@@ -211,8 +158,8 @@ export default function PrivacyPolicy() {
           </ol>
 
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            This site has no visitor comments and no user accounts, so it keeps no records of
-            either. How long each cookie lasts is in our Cookie Policy.
+            This website itself stores no information about you. We keep emails and other messages
+            for as long as we need them to answer you and to meet our legal duties.
           </p>
 
           {/* Section 7 */}
@@ -271,19 +218,12 @@ export default function PrivacyPolicy() {
           </p>
           <ul className="list-inside list-disc space-y-[4px] pb-[1em]">
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              <strong>Consent:</strong> In the EEA, the UK, and Switzerland, Google&apos;s tags
-              (Google Tag Manager and Google Analytics) set no cookies and read no identifiers until
-              you accept through the cookie consent banner — until then your visit is counted only
-              in an aggregate, cookie-free way that cannot be tied back to you. Session recording
-              (Microsoft Clarity) and marketing tags (Meta Pixel) load only after you explicitly opt
-              in. You can withdraw consent at any time via the Cookie Preferences link in the
-              footer; this site then deletes the tracking cookies it set, Google&apos;s tags return
-              to that cookie-free state, and Clarity and the Meta Pixel stop loading from your next
-              page view.
+              <strong>Consent:</strong> When you choose to contact us and share your details. You
+              can withdraw it at any time by writing to us.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>Legitimate interests:</strong> Operating, securing, and improving this website
-              (for example, essential cookies and server logs), balanced against your rights.
+              (for example, server logs), balanced against your rights.
             </li>
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               <strong>Legal obligation:</strong> Where processing is required to comply with
@@ -291,31 +231,17 @@ export default function PrivacyPolicy() {
             </li>
           </ul>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <strong>How the regional model works.</strong> We use Google Consent Mode. Whether the
-            permissive or the opt-in default applies is determined by Google from your IP address at
-            the time of your visit; IP geolocation is approximate. In the EEA, the UK, and
-            Switzerland, analytics runs cookie-free until you accept. (Switzerland is included
-            because Google&apos;s consent defaults cover it; the data of visitors in Switzerland is
-            protected by Switzerland&apos;s Federal Act on Data Protection (FADP) rather than the
-            GDPR.) Everywhere else, including the United States, analytics cookies are set from your
-            first pageview, and you can turn them off at any time via the Cookie Preferences link in
-            the footer. See our{' '}
-            <Link href="/cookie-policy" className="text-[#0062cc] underline">
-              Cookie Policy
-            </Link>{' '}
-            for the full details.
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             <strong>Your rights.</strong> You have the right to: access the personal data we hold
             about you; have inaccurate data rectified; have your data erased; restrict or object to
             processing; receive your data in a portable format; and withdraw any consent you have
             given, at any time, without affecting the lawfulness of processing before withdrawal.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <strong>Exercising your rights and complaints.</strong> Contact us at <ContactEmail />{' '}
-            to exercise any of these rights; we will respond within the time limits the GDPR sets.
-            You also have the right to lodge a complaint with your national data protection
-            supervisory authority (in the UK, the Information Commissioner&apos;s Office).
+            <strong>Exercising your rights and complaints.</strong> Contact us at{' '}
+            <ContactEmail className="text-[#0062cc] underline" /> to exercise any of these rights;
+            we will respond within the time limits the GDPR sets. You also have the right to lodge a
+            complaint with your national data protection supervisory authority (in the UK, the
+            Information Commissioner&apos;s Office).
           </p>
 
           {/* Section 9 */}
@@ -332,38 +258,28 @@ export default function PrivacyPolicy() {
             supplements the rest of this policy.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <strong>We do not sell or share your personal information.</strong> {siteConfig.name}
-            does not sell personal information, and does not share it for cross-context behavioral
-            advertising, as those terms are defined by California law — and has not done so in the
-            preceding 12 months. We do not knowingly collect or sell the personal information of
-            anyone under 16. We do not collect sensitive personal information beyond what is
-            necessary to provide this website and our services, and we do not use it to infer
-            characteristics about you.
+            <strong>We do not sell your personal information for money.</strong> {siteConfig.name}{' '}
+            has never received, and does not receive, payment for your personal information, and has
+            not done so in the preceding 12 months. We also do not share it for advertising. This
+            website loads no advertising or analytics tags, so there is nothing to opt out of here.
+          </p>
+          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
+            We do not knowingly collect or sell the personal information of anyone under 16. We do
+            not collect sensitive personal information beyond what is necessary to provide this
+            website and our services, and we do not use it to infer characteristics about you.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             <strong>Your rights.</strong> You have the right to: know what personal information we
             collect, use, and disclose, and to access it; delete personal information we collected
-            from you; correct inaccurate personal information; opt out of any sale or sharing of
-            personal information (not applicable, since we do neither); limit the use of sensitive
-            personal information; and not be discriminated against for exercising any of these
-            rights.
+            from you; correct inaccurate personal information; limit the use of sensitive personal
+            information; and not be discriminated against for exercising any of these rights.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <strong>Opt-out preference signals (Global Privacy Control / Do Not Track).</strong> We
-            do not sell or share personal information as defined by California law, so there is
-            nothing for a Global Privacy Control or Do Not Track signal to opt out of, and this site
-            does not read those browser signals. Analytics cookies are set automatically outside the
-            EEA, the UK, and Switzerland — including in the United States — under Google Consent
-            Mode, and any visitor can turn them off at any time via the Cookie Preferences link in
-            the footer; we delete the cookies this site set when you do. Session recording
-            (Microsoft Clarity) and marketing tags (Meta Pixel) never load without your explicit
-            opt-in, anywhere in the world.
-          </p>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            <strong>Exercising your rights.</strong> Submit a request to <ContactEmail />. We will
-            verify your request using information associated with your interactions with us, and you
-            may use an authorized agent to submit a request on your behalf. We will respond within
-            the timeframes California law requires.
+            <strong>Exercising your rights.</strong> Submit a request to{' '}
+            <ContactEmail className="text-[#0062cc] underline" />. We will verify your request using
+            information associated with your interactions with us, and you may use an authorized
+            agent to submit a request on your behalf. We will respond within the timeframes
+            California law requires.
           </p>
 
           {/* Section 10 */}

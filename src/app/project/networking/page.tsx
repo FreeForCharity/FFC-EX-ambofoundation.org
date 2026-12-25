@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Backpack Project',
     description:
-      'https://www.youtube.com/watch?v=VJ5GANRrG1s&t=3s Highlight of backpack distribution at Baranda Elementary school, Heraro Elementary school, and Heraro H ...',
+      'How Ambo Foundation brought backpacks and school supplies to students at three schools in Ethiopia.',
     path: '/project/networking/',
   }),
 }

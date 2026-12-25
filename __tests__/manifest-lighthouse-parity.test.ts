@@ -87,6 +87,8 @@ describe('manifest and Lighthouse parity', () => {
 
     expect(lighthouserc.ci.collect.url).toEqual([
       'http://localhost/index.html',
+      'http://localhost/contact/index.html',
+      'http://localhost/about/index.html',
       'http://localhost/cookie-policy/',
       'http://localhost/privacy-policy/',
       'http://localhost/terms-of-service/',

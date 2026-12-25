@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Home | Ambo Foundation',
     description:
-      'Our goal is to guide students to advance through education and become leaders and role models for their communities. Supporting students dedicated to academ ...',
+      'Ambo Foundation guides students in Ethiopia through education with tutoring, networking and awards.',
     path: '/',
   }),
 }

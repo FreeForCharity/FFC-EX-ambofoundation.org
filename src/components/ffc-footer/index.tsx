@@ -229,6 +229,14 @@ export default function FfcFooter() {
           <a href={siteConfig.supportedBy.url} target="_blank" rel="noopener noreferrer">
             {siteConfig.supportedBy.name}
           </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-ambofoundation.org#manage-this-site"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Manage this site
+          </a>
           {parentOrg && (
             <>
               {' | A project of '}

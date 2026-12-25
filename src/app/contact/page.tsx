@@ -7,8 +7,7 @@ import { pageMetadata } from '@/lib/pageMetadata'
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Contact',
-    description:
-      '@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF90aXRsZSIsInNldHRpbmdzIjp7ImJlZm9yZSI6IiIsImFmdGVyIjoiIn19@ Get in Touch Email ambofoundation1@gmail.c ...',
+    description: 'Contact Ambo Foundation by email, or follow us on Instagram and YouTube.',
     path: '/contact/',
   }),
 }

@@ -382,3 +382,116 @@ body {
     min-height: 0;
   }
 }
+
+/* Sliders and photos wired by src/components/clone-slider. */
+body .ffc-clone .et-pb-slider-arrows button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: ETmodules !important;
+  line-height: 1;
+  padding: 0;
+}
+body .ffc-clone .et_pb_slider .et-pb-slider-arrows button:focus-visible {
+  opacity: 1;
+}
+body .ffc-clone .et_pb_slider .et-pb-arrow-prev:focus-visible {
+  left: 22px;
+}
+body .ffc-clone .et_pb_slider .et-pb-arrow-next:focus-visible {
+  right: 22px;
+}
+body .ffc-clone .et-pb-controllers .ambo-dot {
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+  cursor: pointer;
+  height: 12px;
+  margin: 0 4px 4px;
+  padding: 0;
+  width: 12px;
+}
+body .ffc-clone .et-pb-controllers .ambo-dot.et-pb-active-control {
+  background-color: #281f5e;
+}
+/* The photo gallery's dots sit under the photo: 37 of them would cover it. */
+body .ffc-clone .et_pb_gallery .et-pb-controllers {
+  height: auto;
+  margin-top: 12px;
+  position: static;
+}
+body .ffc-clone .et_pb_gallery_fullwidth .et_pb_gallery_image img {
+  max-height: 80vh;
+  object-fit: contain;
+}
+@media (hover: none) {
+  body .ffc-clone .et_pb_slider .et-pb-arrow-prev {
+    left: 4px;
+    opacity: 1;
+  }
+  body .ffc-clone .et_pb_slider .et-pb-arrow-next {
+    opacity: 1;
+    right: 4px;
+  }
+}
+.ambo-lightbox {
+  background: transparent;
+  border: 0;
+  margin: auto;
+  max-height: 96vh;
+  max-width: 96vw;
+  padding: 0;
+}
+.ambo-lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+.ambo-lightbox img {
+  display: block;
+  max-height: 92vh;
+  max-width: 92vw;
+}
+.ambo-lightbox button {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  font-size: 28px;
+  height: 44px;
+  line-height: 40px;
+  margin-top: -22px;
+  position: absolute;
+  top: 50%;
+  width: 44px;
+}
+.ambo-lightbox button:nth-of-type(1) {
+  left: 8px;
+}
+.ambo-lightbox button:nth-of-type(2) {
+  right: 8px;
+}
+.ambo-lightbox button:nth-of-type(3) {
+  margin-top: 0;
+  right: 8px;
+  top: 8px;
+}
+
+/* Email blocks that stand in for the source site's forms. */
+.ffc-clone .ambo-email-block {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+.ffc-clone .ambo-email-block p {
+  padding-bottom: 1rem;
+}
+body .ffc-clone .ambo-email-block a.ambo-email-button {
+  background: #281f5e;
+  border-radius: 5px;
+  color: #fff !important;
+  display: inline-block;
+  font-weight: 700;
+  padding: 10px 28px;
+}

@@ -7,8 +7,7 @@ import { pageMetadata } from '@/lib/pageMetadata'
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Projects',
-    description:
-      '@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF90aXRsZSIsInNldHRpbmdzIjp7ImJlZm9yZSI6IiIsImFmdGVyIjoiIn19@',
+    description: 'Projects by Ambo Foundation, including backpacks for students in Ethiopia.',
     path: '/project-page/',
   }),
 }

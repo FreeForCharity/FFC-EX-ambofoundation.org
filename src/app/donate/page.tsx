@@ -7,8 +7,7 @@ import { pageMetadata } from '@/lib/pageMetadata'
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Donate',
-    description:
-      '@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF90aXRsZSIsInNldHRpbmdzIjp7ImJlZm9yZSI6IiIsImFmdGVyIjoiIn19@ Donation form',
+    description: 'Support Ambo Foundation and the students it helps. Email us to make a donation.',
     path: '/donate/',
   }),
 }
