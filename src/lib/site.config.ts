@@ -205,9 +205,8 @@ export const siteConfig: SiteConfig = {
     'We are a Non-profit Organization dedicated to youth development. Our mission is to provide academic support for students in impoverished, disadvantaged villages in Ethiopia to attend school and further their education.',
   shortDescription:
     'Our mission is to provide academic support for students in impoverished, disadvantaged villages in Ethiopia to attend school and further their education.',
-  // No custom domain yet (public/CNAME absent), so the site is served from
-  // the GitHub Pages project URL. Switch to https://ambofoundation.org at DNS cutover.
-  url: 'https://freeforcharity.github.io',
+  // Must match public/CNAME.
+  url: 'https://ambofoundation.org',
   twitterHandle: '',
   contactEmail: 'ambofoundation1@gmail.com',
   keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Ambo Foundation'],

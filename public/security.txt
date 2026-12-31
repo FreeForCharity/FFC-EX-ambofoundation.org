@@ -12,7 +12,7 @@
 Contact: mailto:ambofoundation1@gmail.com
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-ambofoundation.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-ambofoundation.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-ambofoundation.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-ambofoundation.org/security-acknowledgements
+Canonical: https://ambofoundation.org/.well-known/security.txt
+Canonical: https://ambofoundation.org/security.txt
+Policy: https://ambofoundation.org/vulnerability-disclosure-policy
+Acknowledgments: https://ambofoundation.org/security-acknowledgements
